@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=68.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "docs-lookup-pipeline"
+version = "0.1.0"
+description = "Documentation lookup, caching, and freshness pipeline for AI agent real-time doc retrieval"
+readme = "README.md"
+license = {text = "MIT"}
+authors = [{name = "Nick Krzemienski"}]
+requires-python = ">=3.10"
+dependencies = []
+
+[project.scripts]
+docs-lookup = "docs_lookup_pipeline.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
